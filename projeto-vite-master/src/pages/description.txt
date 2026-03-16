@@ -1,0 +1,1 @@
+A pasta 'pages' será responsável por páginas futuras, no momento só teremos a pagina Home, porém em outros projetos terão outras páginas.

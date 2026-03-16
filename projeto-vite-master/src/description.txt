@@ -1,0 +1,1 @@
+O App.jsx e App.css serão responsáveis por quase nada, apenas a centralização dos demais componentes

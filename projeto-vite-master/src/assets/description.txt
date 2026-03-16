@@ -1,0 +1,1 @@
+Esta pasta é responsável por armazenar imagens, icones, vídeos e etc. Todas as mídias que ficarão privadas no site.

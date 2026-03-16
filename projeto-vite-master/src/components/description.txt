@@ -1,0 +1,1 @@
+A pasta 'components' será responsável por armazenar os componentes gerais da aplicação, que serão compartilhados com todas as páginas.
